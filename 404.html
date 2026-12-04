@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found — Mariyam Haider</title>
+<meta name="robots" content="noindex">
+<script>
+// Old Ghost links. Growing Gains posts moved to Substack with the same slug.
+(function () {
+  var POSTS = ["a-letter-by-former-knc-student","all-that-is-good-for-health-this-summer","an-evening-with-british-asian-actor","an-interview-with-poet-and-dancer","annapoorani-and-career-aspirations","building-allyship-and-solidarity","can-anyone-ever-be-completely-fearless","cancel-culture-within-families","comparing-love-is-diminishing-it","friends-becoming-informed-safe-spaces","holding-grief-in-a-post-pandemic","how-are-you-solidarity","investigating-shame-in-a-log-kya-kahenge-society","it-is-time-the-silent-amongst-us","laapataa-ladies-and-its-innocence","learning-to-knock-on-doors-literally","learning-to-offer-solace-to-loved","lessons-in-mother-daughter-relationship","letting-the-greys-and-silvers-speak","making-comfort-not-pain-the-starting","mira-nairs-a-suitable-boy","on-communities-and-solidarity","poem-born-a-woman","poetry-performances-new-seasons","re-looking-at-the-losses-and-failures","reading-and-listening-to-voices-on","recognising-meanings-of-shab-e-barat","recognising-our-entry-points-towards-solidarity","redefining-belonging-to-our-natal","redefining-friendships-in-your-thirties","redrawing-boundaries-as-an-adult","rehumanising-ourselves-protecting-childhood","reviving-summer-vacations-as-an-adult","staying-in-touch-with-trees-to-keep-up-with-time","superboys-of-malegaon-indian-muslimness","the-adulthood-jig-is-up","the-dangers-of-knee-jerk-internet","the-idea-of-getting-settled-becomes","the-silent-yet-active-female-solidarity","this-poem-is-not-a-poem","to-demonstrate-to-ourselves-and-grieve","to-mother-or-not-now-how","to-thread-or-not-in-your-30s","travelling-as-adult-children-with","what-is-muharram-teaching-me-this","when-women-objectify-other-womens","zarda-jalebis-ginger-cat-republic-day-flag"];
+  var SUBSTACK = "https://mariyam.substack.com";
+  var parts = location.pathname.split("/").filter(Boolean);
+  var first = (parts[0] || "").toLowerCase();
+  var to = null;
+  if (parts.length === 1 && POSTS.indexOf(first) !== -1) to = SUBSTACK + "/p/" + first;
+  else if (["blog", "tag", "author", "rss", "page", "coming-soon-2"].indexOf(first) !== -1) to = SUBSTACK + "/";
+  if (to) location.replace(to);
+})();
+</script>
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=cardo:700|inter:400,500,600&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="top-row">
+    <a class="logo" href="/">Mariyam Haider</a>
+    <a class="button" href="https://mariyam.substack.com/subscribe">Subscribe</a>
+  </div>
+  <nav class="site-nav">
+    <a href="/">Home</a>
+    <a href="https://www.mainbhimuslim.com/">Main Bhi Muslim</a>
+    <a href="https://mariyam.substack.com/">Growing Gains</a>
+    <a href="/selected-work/">Selected Work</a>
+  </nav>
+</header>
+<main>
+  <div class="column content">
+    <h1>Page not found</h1>
+    <p style="margin-top:24px">This page is not here. Go to the <a href="/">home page</a>, or read <a href="https://mariyam.substack.com/">Growing Gains</a> on Substack.</p>
+  </div>
+</main>
+</body>
+</html>
